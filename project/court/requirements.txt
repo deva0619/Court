@@ -1,0 +1,6 @@
+nltk
+numpy
+scikit-learn
+networkx
+PyPDF2
+streamlit
